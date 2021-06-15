@@ -23,8 +23,11 @@
 
 # **DESIGNS**
 ## **DESIGN 1 (YASH ANGADI)**
+![4de8985e-b454-42d9-b3e5-7b75a77cd5c8](https://user-images.githubusercontent.com/83936013/122107174-6c931100-ce38-11eb-9e04-9e431fa23df0.jpg)
+
 
 ## **DESIGN 2 (SHREYAS MURAGODMATH)**
+![69a40d57-4c7e-4ed4-bf29-1f751cfdf4cb](https://user-images.githubusercontent.com/83936013/122107182-6e5cd480-ce38-11eb-9707-45c569fe3c75.jpg)
 
 ## **DESIGN 3 (RAJESHGOUDA PATIL)**
 
