@@ -17,7 +17,7 @@
 ***
 
 # **3.3 MORPHOLOGICAL CHART**
-![Screenshot 2021-06-16 000709](https://user-images.githubusercontent.com/83936013/122106072-170a3480-ce37-11eb-853f-e8bf781fab8d.png)
+![Screenshot 2021-06-16 000321](https://user-images.githubusercontent.com/83936013/122109092-9c431880-ce3a-11eb-9c0e-73fa3b60a5b2.png)
 
 ***
 
