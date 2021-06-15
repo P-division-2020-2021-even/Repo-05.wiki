@@ -1,0 +1,14 @@
+# **ESTABLISHING FUNCTIONS**
+
+***
+# **3.1 FUNCTION PERSPECTIVE**
+|SL.NO|FUNCTIONS FROM USER PERSPECTIVE|FUNCTIONS FROM ENGINEER PERSPECTIVE|
+|:-:|:-:|:-:|
+|1|Alarm system- alarm turns on if password is incorrect |Incorrect/Correct password indication on led display|
+|2|It should have a pin authentication as a password security. Should intake a pin from the user |Alarm activation on incorrect password|
+|3|It should have automatic door opening. Open the door when the locks are opend |Door opening automatically on unlocking both the locks |
+|4|It should have multiple compartments - Storage. Should accommodate enough of user's goods. Sliding and replaceable compartments and drawers |System activation on pressing ON button|
+
+***
+
+# **3.2 FUNCTION TREE**
