@@ -47,9 +47,7 @@
 ||COST|9|cost efficient because of usage of simple material|
 
 ***
-# **SELECTED DESIGN**
-![](file:///C:/Users/asus/Pictures/Camera%20Roll/Digital%20Locker.jpg)
-
+# **4.4 SELECTED DESIGN**
 
 
 
