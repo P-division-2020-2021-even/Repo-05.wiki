@@ -14,4 +14,8 @@
 # **3.2 FUNCTION TREE**
 ![Digital Locker](https://user-images.githubusercontent.com/83936013/122103293-1623d380-ce34-11eb-910d-96c3a5aa8d40.jpg)
 
+***
+
+# **3.3 MORPHOLOGICAL CHART**
+
 
