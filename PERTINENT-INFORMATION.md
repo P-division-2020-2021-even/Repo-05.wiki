@@ -22,38 +22,6 @@
 
 ***
 # **INTRODUCTION**
-The opportunity to explore materials and discover their potential is constantly evolving. An inquisitive and curious mind is needed to ensure that materials continue to push creative boundaries while still remaining functional under the decorative we deal with the project using components of mechatronics.
+**Smart lockers are changing the way that consumers shop. In light of growing consumer preference for convenience and flexibility in how they pick up a package or online order, more retailers are recognizing the benefits associated with integrating a smart locker system into their store pickup services.**
 
-The goal of this module is to move from defining the problem to designing a solution. We begin by learning about the exploration phase, and we will exit this phase with a number of design concepts for peer review. We also learn how to decompose a design to evaluate its overall function, and essential process in creating good design essential to the life of our design. Finally, we learn how to critically examine past design artifacts to inform our current concepts so that we can sensibly differentiate our product.
-
-From this we build trust among our team mates, which also helps in the personality development and with individual self confidence and co-ordination among us.
-# **OBJECTIVE**
-|SL.NO||
-|:---:|:-:|
-|1|Semi digital locker|
-|2|User friendly|
-|3|Secure device|
-|4|Portable|
-|5|reliable material|
-|6|long duration battery , battery placed outside the locker|
-
-# **CONSTRAINTS**
-|SL.NO||
-|:---:|:-:|
-|1|The budget should be around 4000-5000 Rs|
-|2|The dimension of the locker should not exceed 1.5*1.5*1.5 ft|
-|3|The weight of the locker should be within 1Kg|
-|4|The locker should be made with a double lock system|
-
-# **FUNCTIONS**
-|SL.NO||
-|:---:|:-:|
-|1|Alarm system|
-|2|It should have a pin authentication as a password security|
-|3|It should have automatic door opening|
-|4|It should have multiple compartments |
-
-
-
-
- 
+**In this article, we’ll break down exactly what smart lockers are and what problems they can help businesses address. We’ll also look at some of the benefits associated with utilizing smart retail parcel lockers, both from the retailer and from the customer perspective. Gaining a better understanding of how smart lockers work and what role they play in a retail environment can provide insight into how this locker technology is revolutionizing retail shopping.**
