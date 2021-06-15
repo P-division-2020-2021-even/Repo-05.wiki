@@ -17,5 +17,16 @@
 ***
 
 # **3.3 MORPHOLOGICAL CHART**
+![Screenshot 2021-06-16 000709](https://user-images.githubusercontent.com/83936013/122106072-170a3480-ce37-11eb-853f-e8bf781fab8d.png)
 
+***
+
+# **DESIGNS**
+## **DESIGN 1 (YASH ANGADI)**
+
+## **DESIGN 2 (SHREYAS MURAGODMATH)**
+
+## **DESIGN 3 (RAJESHGOUDA PATIL)**
+
+## **DESIGN 4 (GOURI SIRIYANNAVAR)**
 
