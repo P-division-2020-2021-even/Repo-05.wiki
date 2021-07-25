@@ -1,5 +1,9 @@
 # **CODE FOR INTEGRATED CIRCUIT 1**
 
+
+![Screenshot 2021-07-25 200353](https://user-images.githubusercontent.com/83936013/126902949-09bd9190-034f-41ca-9817-bc218bbe6232.png)
+
+
 #include <Keypad.h>
 
 #include <LiquidCrystal.h>
@@ -415,6 +419,8 @@ lcd.clear();
 ***
 
 # **CODE FOR INTEGRATED CIRCUIT 2**
+
+![Screenshot 2021-07-25 200319](https://user-images.githubusercontent.com/83936013/126902948-31d27661-1780-4968-9705-9c50acde8564.png)
 
 #include <Servo.h>
 Servo myservo;
