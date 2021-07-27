@@ -5,4 +5,6 @@ steps to open assembly file :-
 download zip file << extract << Team-5 3D Model P-Division << TEAM-5 Final 3D Model << TEAM5FINAL
 
 
+click on the link below to download the zip file.
+
 [Team-5 3D Model P-Division.zip](https://github.com/P-division-2020-2021-even/Repo-05/files/6887075/Team-5.3D.Model.P-Division.zip)
