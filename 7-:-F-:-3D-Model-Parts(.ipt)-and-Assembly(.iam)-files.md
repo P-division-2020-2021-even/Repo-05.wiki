@@ -4,6 +4,10 @@ steps to open assembly file :-
 
 download zip file << extract << Team-5 3D Model P-Division << TEAM-5 Final 3D Model << TEAM5FINAL
 
+or
+
+download zip file << extract ---> open the source file from inventor professional 
+
 
 click on the link below to download the zip file.
 
