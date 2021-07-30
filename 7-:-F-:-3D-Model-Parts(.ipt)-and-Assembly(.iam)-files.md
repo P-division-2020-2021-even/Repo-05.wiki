@@ -12,3 +12,6 @@ download zip file << extract ---> open the source file from inventor professiona
 click on the link below to download the zip file.
 
 [Team-5 3D Model P-Division.zip](https://github.com/P-division-2020-2021-even/Repo-05/files/6887075/Team-5.3D.Model.P-Division.zip)
+
+
+![thank-you-lettering-with-curls_1262-6964](https://user-images.githubusercontent.com/83936013/127639545-3cd86bd6-5575-4584-bb27-04dc4d353bd3.jpg)
